@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!--Basic Page setup-->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!--website title-->
+        <title>Student Spoon | Home </title>
+
+        <!--Link to external CSS file-->
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+        <script src="script.js"></script>
+        <!-- Header section-->
+        <header class ="site-header">
+            <h1 class="logo">Student Spoon</h1>
+
+
+    <!--Desktop navigation links-->
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="recipes.html">Browse Recipes</a>
+            <a href="categories.html">Categories</a>
+            <a href="about.html">About Us</a>
+            <a href="upload.html">Upload Recipes</a>      
+        </nav>
+        <!--header icons-->
+        <!-- Header icons -->
+        <div class="header-icons">
+
+            <!-- Saved recipes page -->
+            <a href="saved.html">♡</a>
+
+            <!-- Login page -->
+            <a href="login.html">👤</a>
+
+            <!-- Mobile menu button -->
+            <button class="menu-btn">☰</button>
+        </div>
+    </header>
+
+<!-- MAIN CONTENT -->
+<main>
+
+    <!-- Hero section -->
+    <section class="hero">
+
+        <h2>Find Cheap and Easy Student Meals</h2>
+
+        <!-- Search bar -->
+        <input type="text"
+               placeholder="Search Recipes..."
+               class="search-bar">
+
+    </section>
+
+    <!--CATEGORY SECTION -->
+    <section class="categories">
+
+        <h2>Browse By Category</h2>
+
+        <!-- Flex container for categories -->
+        <div class="category-container">
+
+            <a href="categories.html" class="category-box">
+                Cheap Meals
+            </a>
+
+            <a href="categories.html" class="category-box">
+                Quick Meals
+            </a>
+
+            <a href="categories.html" class="category-box">
+                Vegetarian
+            </a>
+
+            <a href="categories.html" class="category-box">
+                Beginner Recipes
+            </a>
+
+            <a href="categories.html" class="category-box">
+                High Protein
+            </a>
+
+        </div>
+
+    </section>
+
+    <!--POPULAR RECIPES SECTION-->
+    <section class="popular-recipes">
+
+        <h2>Popular Recipes</h2>
+
+        <!-- Recipe cards container -->
+        <div class="recipe-container">
+
+            <!-- ========= Recipe Card 1 ========= -->
+            <article class="recipe-card">
+
+                <!-- Favourite button -->
+                <button class="heart-btn">♡</button>
+
+                <!-- Lazy loading improves performance -->
+                <img src="images/pizza.jpg"
+                     alt="Margarita Pizza"
+                     loading="lazy">
+
+                <h3>Margarita Pizza</h3>
+
+                <p>30 Minutes - Easy</p>
+
+                <p>
+                    A simple cheesy pizza recipe that is
+                    affordable and easy for students.
+                </p>
+
+                <!-- Link to recipe page -->
+                <a href="pizza.html" class="recipe-link">
+                    View Recipe
+                </a>
+
+            </article>
+
+            <!-- Recipe Card 2 -->
+            <article class="recipe-card">
+
+                <!-- Favourite button -->
+                <button class="heart-btn">♡</button>
+
+                <!-- Lazy loading used again -->
+                <img src="images/pesto-pasta.jpg"
+                     alt="Creamy Chicken Pesto Pasta"
+                     loading="lazy">
+
+                <h3>Creamy Chicken Pesto Pasta</h3>
+
+                <p>20 Minutes - Easy</p>
+
+                <p>
+                    A quick creamy pasta recipe that is
+                    perfect for students on a budget.
+                </p>
+
+                <!-- Link to recipe page -->
+                <a href="pesto-pasta.html" class="recipe-link">
+                    View Recipe
+                </a>
+
+            </article>
+
+            <!-- Recipe Card 3 -->
+            <article class="recipe-card">
+
+                <!-- Favourite button -->
+                <button class="heart-btn">♡</button>
+
+                <!-- Lazy loading -->
+                <img src="images/burger.jpg"
+                     alt="Loaded Beef Burger"
+                     loading="lazy">
+
+                <h3>Loaded Beef Burger</h3>
+
+                <p>25 Minutes - Medium</p>
+
+                <p>
+                    A filling homemade burger recipe with fries
+                    that is simple to make.
+                </p>
+
+                <!-- Link to recipe page -->
+                <a href="burger.html" class="recipe-link">
+                    View Recipe
+                </a>
+
+            </article>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!--FOOTER SECTION -->
+<footer class="footer">
+
+    <p>&copy; 2026 Student Spoon</p>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

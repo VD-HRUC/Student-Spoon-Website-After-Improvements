@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Basic page setup -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website title -->
+    <title>Student Spoon | Browse Recipes</title>
+
+    <!-- Link to CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!--HEADER SECTION-->
+    <header class="header">
+
+        <!-- Website logo -->
+        <h1 class="logo">Student Spoon</h1>
+
+        <!-- Navigation links -->
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="recipes.html">Browse Recipes</a>
+            <a href="categories.html">Categories</a>
+            <a href="about.html">About Us</a>
+            <a href="upload.html">Upload Recipes</a>
+        </nav>
+
+        <!-- Header icons -->
+        <div class="header-icons">
+
+            <!-- Saved recipes -->
+            <a href="saved.html">♡</a>
+
+            <!-- Login page -->
+            <a href="login.html">👤</a>
+
+            <!-- Mobile menu button -->
+            <button class="menu-btn">☰</button>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN CONTENT  -->
+    <main>
+
+        <!-- Page heading section -->
+        <section class="page-title">
+
+            <h2>Browse Recipes</h2>
+
+            <p>
+                Discover cheap, easy and tasty meals perfect for students.
+            </p>
+
+             <!-- Search Bar -->
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search recipes...">
+        </div>
+
+        </section>
+
+        <!-- FILTER SECTION  -->
+        <section class="filter-section">
+
+            <h3>Recipe Categories</h3>
+
+            <!-- Flex container for filters -->
+            <div class="filter-container">
+
+                <button class="filter-btn">Cheap Meals</button>
+                <button class="filter-btn">Quick Meals</button>
+                <button class="filter-btn">Vegetarian</button>
+                <button class="filter-btn">High Protein</button>
+                <button class="filter-btn">Beginner Recipes</button>
+
+            </div>
+
+        </section>
+
+        <!--  RECIPE SECTION  -->
+        <section class="recipe-list">
+
+            <div class="recipe-container">
+
+                <!--  Recipe Card 1 -->
+                <article class="recipe-card">
+
+                    <button class="heart-btn">♡</button>
+
+                    <!-- Lazy loading improves performance -->
+                    <img src="images/pizza.jpg"
+                         alt="Margarita Pizza"
+                         loading="lazy">
+
+                    <h3>Margarita Pizza</h3>
+
+                    <p>30 Minutes - Easy</p>
+
+                    <p>
+                        A cheesy homemade pizza recipe that is
+                        simple and affordable.
+                    </p>
+
+                    <a href="pizza.html" class="recipe-link">
+                        View Recipe
+                    </a>
+
+                </article>
+
+                <!--  Recipe Card 2-->
+                <article class="recipe-card">
+
+                    <button class="heart-btn">♡</button>
+
+                    <img src="images/pesto-pasta.jpg"
+                         alt="Creamy Chicken Pesto Pasta"
+                         loading="lazy">
+
+                    <h3>Creamy Chicken Pesto Pasta</h3>
+
+                    <p>20 Minutes - Easy</p>
+
+                    <p>
+                        A creamy pesto pasta recipe that is quick
+                        and perfect for students.
+                    </p>
+
+                    <a href="pesto-pasta.html" class="recipe-link">
+                        View Recipe
+                    </a>
+
+                </article>
+
+                <!-- Recipe Card 3  -->
+                <article class="recipe-card">
+
+                    <button class="heart-btn">♡</button>
+
+                    <img src="images/burger.jpg"
+                         alt="Loaded Beef Burger"
+                         loading="lazy">
+
+                    <h3>Loaded Beef Burger</h3>
+
+                    <p>25 Minutes - Medium</p>
+
+                    <p>
+                        A homemade burger meal with fries that is
+                        filling and easy to make.
+                    </p>
+
+                    <a href="burger.html" class="recipe-link">
+                        View Recipe
+                    </a>
+
+                </article>
+
+                <!-- Recipe Card 4  -->
+                <article class="recipe-card">
+
+                    <button class="heart-btn">♡</button>
+
+                    <img src="images/noodles.jpg"
+                         alt="Chicken Noodles"
+                         loading="lazy">
+
+                    <h3>Chicken Noodles</h3>
+
+                    <p>15 Minutes - Easy</p>
+
+                    <p>
+                        A quick noodle recipe packed with flavour
+                        and suitable for busy students.
+                    </p>
+
+                    <a href="noodles.html" class="recipe-link">
+                        View Recipe
+                    </a>
+
+                </article>
+
+                <!--  Recipe Card 5  -->
+                <article class="recipe-card">
+
+                    <button class="heart-btn">♡</button>
+
+                    <img src="images/fried-rice.jpg"
+                         alt="Egg Fried Rice"
+                         loading="lazy">
+
+                    <h3>Egg Fried Rice</h3>
+
+                    <p>15 Minutes - Easy</p>
+
+                    <p>
+                        A cheap and simple fried rice recipe using
+                        basic ingredients.
+                    </p>
+
+                    <a href="fried-rice.html" class="recipe-link">
+                        View Recipe
+                    </a>
+
+                </article>
+
+                <!--  Recipe Card 6  -->
+                <article class="recipe-card">
+
+                    <button class="heart-btn">♡</button>
+
+                    <img src="images/wrap.jpg"
+                         alt="Chicken Wrap"
+                         loading="lazy">
+
+                    <h3>Chicken Wrap</h3>
+
+                    <p>10 Minutes - Easy</p>
+
+                    <p>
+                        A quick chicken wrap recipe that is ideal
+                        for lunch or dinner.
+                    </p>
+
+                    <a href="wrap.html" class="recipe-link">
+                        View Recipe
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+        <section class="popular-recipes">
+
+            <h2>Uploaded Recipes</h2>
+        
+            <div id="uploadedRecipesContainer" class="recipe-container">
+        
+            </div>
+        
+        </section>
+
+    </main>
+
+    <!-- FOOTER SECTION  -->
+    <footer class="footer">
+
+        <p>&copy; 2026 Student Spoon</p>
+
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

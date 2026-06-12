@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Basic page setup -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website title -->
+    <title>Student Spoon | Upload Recipe</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!--  HEADER SECTION  -->
+    <header class="header">
+
+        <!-- Website logo -->
+        <h1 class="logo">Student Spoon</h1>
+
+        <!-- Navigation links -->
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="recipes.html">Browse Recipes</a>
+            <a href="categories.html">Categories</a>
+            <a href="about.html">About Us</a>
+            <a href="upload.html">Upload Recipes</a>
+        </nav>
+
+        <!-- Header icons -->
+        <div class="header-icons">
+
+            <!-- Saved recipes -->
+            <a href="saved.html">♡</a>
+
+            <!-- Login page -->
+            <a href="login.html">👤</a>
+
+            <!-- Mobile menu button -->
+            <button class="menu-btn">☰</button>
+
+        </div>
+
+    </header>
+
+    <!--  MAIN CONTENT -->
+    <main>
+
+        <!-- Upload page heading -->
+        <section class="upload-hero">
+
+            <h2>Upload Your Recipe</h2>
+
+            <p>
+                Share your favourite student meals with the
+                Student Spoon community.
+            </p>
+
+        </section>
+
+        <!--  UPLOAD FORM SECTION  -->
+        <!-- UPLOAD FORM SECTION -->
+<form id="uploadForm" class="upload-form">
+
+    <!-- Left side -->
+    <div class="upload-left">
+
+        <label for="recipeTitle">Recipe Title</label>
+        <input type="text" id="recipeTitle" placeholder="Enter Recipe Title">
+
+        <label for="recipeTime">Cooking Time</label>
+        <input type="text" id="recipeTime" placeholder="e.g 20 mins">
+
+        <label for="recipeBudget">Budget</label>
+        <input type="text" id="recipeBudget" placeholder="e.g £5">
+
+        <label for="recipeImage">Recipe Image</label>
+
+        <label class="image-upload-box">
+
+            <span class="upload-icon">⇧</span>
+            <span>Click to upload image</span>
+
+            <input
+                type="file"
+                id="recipeImage"
+                accept="image/*"
+                hidden>
+
+        </label>
+
+    </div>
+
+    <!-- Right side -->
+    <div class="upload-right">
+
+        <label for="recipeIngredients">Ingredients</label>
+
+        <textarea
+            id="recipeIngredients"
+            placeholder="List your ingredients here..."></textarea>
+
+        <label for="recipeInstructions">Instructions</label>
+
+        <textarea
+            id="recipeInstructions"
+            placeholder="Write your step by step instructions here..."></textarea>
+
+        <button type="submit" class="upload-submit">
+            Upload Recipe
+        </button>
+
+    </div>
+
+</form>
+
+        <!--  GUIDELINES SECTION  -->
+        <section class="guidelines-section">
+
+            <h2>Recipe Guidelines</h2>
+
+            <!-- Flex container -->
+            <div class="guidelines-container">
+
+                <!--  Guideline 1  -->
+                <article class="guideline-box">
+
+                    <h3>🍽️ Keep It Simple</h3>
+
+                    <p>
+                        Upload recipes that are easy for students
+                        and beginners to follow.
+                    </p>
+
+                </article>
+
+                <!--  Guideline 2  -->
+                <article class="guideline-box">
+
+                    <h3>💷 Budget Friendly</h3>
+
+                    <p>
+                        Recipes should use affordable ingredients
+                        where possible.
+                    </p>
+
+                </article>
+
+                <!--  Guideline 3  -->
+                <article class="guideline-box">
+
+                    <h3>📖 Clear Instructions</h3>
+
+                    <p>
+                        Include clear step-by-step instructions
+                        so users can follow easily.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+
+        <p>&copy; 2026 Student Spoon</p>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

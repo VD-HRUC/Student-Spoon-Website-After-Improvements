@@ -1,0 +1,561 @@
+/* ================= BASIC RESET ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8ef;
+    color: #333;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #ff8c42;
+    color: white;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 22px;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* ================= HERO / PAGE TITLES ================= */
+
+.hero,
+.page-title,
+.about-hero,
+.upload-hero,
+.login-hero,
+.register-hero,
+.saved-hero,
+.recipe-hero {
+    text-align: center;
+    padding: 60px 8%;
+    background-color: #ffe0c2;
+}
+
+.hero h2,
+.page-title h2,
+.about-hero h2,
+.upload-hero h2,
+.login-hero h2,
+.register-hero h2,
+.saved-hero h2,
+.recipe-hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.search-bar {
+    width: 60%;
+    max-width: 500px;
+    padding: 14px;
+    margin-top: 20px;
+    border: 2px solid #ff8c42;
+    border-radius: 25px;
+    font-size: 16px;
+}
+
+/* ================= CATEGORIES ================= */
+
+.categories,
+.categories-page,
+.filter-section,
+.popular-recipes,
+.recipe-list,
+.saved-recipes,
+.related-section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.category-container,
+.categories-container,
+.filter-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.category-box,
+.filter-btn,
+.category-link,
+.recipe-link,
+.browse-btn,
+.submit-btn {
+    background-color: #ff8c42;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 25px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.category-box:hover,
+.filter-btn:hover,
+.category-link:hover,
+.recipe-link:hover,
+.browse-btn:hover,
+.submit-btn:hover {
+    background-color: #e86f22;
+}
+
+/* ================= RECIPE CARDS ================= */
+
+.recipe-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.recipe-card,
+.category-card,
+.feature-box,
+.guideline-box,
+.benefit-box,
+.info-box {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    width: 280px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.recipe-card img,
+.category-card img {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.recipe-card h3,
+.category-card h3 {
+    margin-bottom: 10px;
+    color: #ff8c42;
+}
+
+.recipe-card p,
+.category-card p {
+    margin-bottom: 12px;
+}
+
+.heart-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 8px 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* ================= ABOUT PAGE ================= */
+
+.about-section,
+.features-section,
+.guidelines-section,
+.benefits-section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.about-image img {
+    width: 400px;
+    border-radius: 15px;
+}
+
+.about-text {
+    max-width: 500px;
+    text-align: left;
+}
+
+.about-text h3 {
+    color: #ff8c42;
+    margin-bottom: 15px;
+}
+
+.features-container,
+.guidelines-container,
+.benefits-container,
+.info-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+/* ================= FORMS ================= */
+
+.upload-section,
+.login-section,
+.register-section {
+    padding: 50px 8%;
+    display: flex;
+    justify-content: center;
+}
+
+.upload-form,
+.login-form,
+.register-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 550px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.form-group textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.register-text,
+.login-text {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.register-text a,
+.login-text a {
+    color: #ff8c42;
+    font-weight: bold;
+}
+
+/* ================= RECIPE DETAIL PAGES ================= */
+
+.recipe-image-section {
+    padding: 40px 8%;
+    display: flex;
+    justify-content: center;
+}
+
+.recipe-image {
+    width: 600px;
+    border-radius: 15px;
+}
+
+.recipe-info,
+.ingredients-section,
+.instructions-section {
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.ingredients-list,
+.instructions-list {
+    max-width: 700px;
+    margin: 20px auto;
+    text-align: left;
+    background-color: white;
+    padding: 30px 45px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.ingredients-list li,
+.instructions-list li {
+    margin-bottom: 12px;
+}
+
+/* ================= EMPTY SAVED SECTION ================= */
+
+.empty-saved {
+    text-align: center;
+    padding: 50px 8%;
+}
+
+.empty-saved p {
+    margin-bottom: 25px;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #ff8c42;
+    color: white;
+    margin-top: 40px;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media screen and (max-width: 768px) {
+
+    .header {
+        flex-wrap: wrap;
+        padding: 20px;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero h2,
+    .page-title h2,
+    .about-hero h2,
+    .upload-hero h2,
+    .login-hero h2,
+    .register-hero h2,
+    .saved-hero h2,
+    .recipe-hero h2 {
+        font-size: 28px;
+    }
+
+    .search-bar {
+        width: 90%;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .recipe-card,
+    .category-card,
+    .feature-box,
+    .guideline-box,
+    .benefit-box,
+    .info-box {
+        width: 100%;
+    }
+
+    .recipe-image {
+        width: 100%;
+    }
+    /* Shows mobile navigation when menu button is clicked */
+    .nav-links.active {
+        display: flex;
+    }
+}
+
+/* search bar css */
+.search-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#searchInput {
+    width: 300px;
+    max-width: 90%;
+    padding: 10px;
+    border: 2px solid #ff8c42;
+    border-radius: 5px;
+    font-size: 16px;
+}
+/* index.html css to look like the other pages*/
+.site-header {
+    background-color: #ff7f32;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 8%;
+}
+
+.site-header h1 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.header-icons {
+    display: flex;
+    gap: 20px;
+    font-size: 24px;
+}
+
+.header-icons a {
+    color: white;
+    text-decoration: none;
+}
+
+.upload-page {
+    min-height: 100vh;
+    padding: 60px 8%;
+    background-color: #fffaf2;
+}
+
+.upload-form {
+    margin: 0 auto;
+}
+
+.upload-left,
+.upload-right {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+.upload-form label {
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.upload-form input,
+.upload-form textarea {
+    margin-bottom: 30px;
+    padding: 18px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.upload-form textarea {
+    height: 130px;
+    resize: none;
+}
+
+.image-upload-box {
+    height: 120px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.upload-icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.upload-submit {
+    padding: 18px;
+    background-color: #ffb347;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .upload-form {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .upload-left,
+    .upload-right {
+        width: 90%;
+    }
+}

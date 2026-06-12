@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Basic page setup -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website title -->
+    <title>Student Spoon | Saved Recipes</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!--  HEADER SECTION  -->
+    <header class="header">
+
+        <!-- Website logo -->
+        <h1 class="logo">Student Spoon</h1>
+
+        <!-- Navigation links -->
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="recipes.html">Browse Recipes</a>
+            <a href="categories.html">Categories</a>
+            <a href="about.html">About Us</a>
+            <a href="upload.html">Upload Recipes</a>
+        </nav>
+
+        <!-- Header icons -->
+        <div class="header-icons">
+
+            <!-- Saved recipes page -->
+            <a href="saved.html">♡</a>
+
+            <!-- Login page -->
+            <a href="login.html">👤</a>
+
+            <!-- Mobile menu button -->
+            <button class="menu-btn">☰</button>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN CONTENT  -->
+    <main>
+
+        <!-- Saved recipes heading -->
+        <section class="saved-hero">
+
+            <h2>Saved Recipes</h2>
+
+            <p>
+                View your favourite saved meals and quickly
+                access recipes you enjoy.
+            </p>
+
+        </section>
+
+        <!--  SAVED RECIPES SECTION  -->
+        <section class="saved-recipes">
+
+            <!-- Flex container for recipe cards -->
+            <div class="recipe-container">
+
+                <!-- Saved Recipe 1 -->
+                <article class="recipe-card">
+
+                    <!-- Remove favourite button -->
+                    <button class="heart-btn">❤️</button>
+
+                    <!-- Lazy loading improves performance -->
+                    <img src="images/pizza.jpg"
+                         alt="Margarita Pizza"
+                         loading="lazy">
+
+                    <h3>Margarita Pizza</h3>
+
+                    <p>30 Minutes - Easy</p>
+
+                    <p>
+                        A cheesy homemade pizza recipe that is
+                        simple and affordable.
+                    </p>
+
+                    <!-- View recipe button -->
+                    <a href="pizza.html" class="recipe-link">
+                        View Recipe
+                    </a>
+
+                </article>
+
+                <!--  Saved Recipe 2 -->
+                <article class="recipe-card">
+
+                    <button class="heart-btn">❤️</button>
+
+                    <img src="images/pesto-pasta.jpg"
+                         alt="Creamy Chicken Pesto Pasta"
+                         loading="lazy">
+
+                    <h3>Creamy Chicken Pesto Pasta</h3>
+
+                    <p>20 Minutes - Easy</p>
+
+                    <p>
+                        A creamy pasta recipe perfect for
+                        quick student meals.
+                    </p>
+
+                    <a href="pesto-pasta.html" class="recipe-link">
+                        View Recipe
+                    </a>
+
+                </article>
+
+                <!--  Saved Recipe 3 -->
+                <article class="recipe-card">
+
+                    <button class="heart-btn">❤️</button>
+
+                    <img src="images/burger.jpg"
+                         alt="Loaded Beef Burger"
+                         loading="lazy">
+
+                    <h3>Loaded Beef Burger</h3>
+
+                    <p>25 Minutes - Medium</p>
+
+                    <p>
+                        A filling homemade burger recipe served
+                        with fries.
+                    </p>
+
+                    <a href="burger.html" class="recipe-link">
+                        View Recipe
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- EMPTY SAVED SECTION  -->
+        <section class="empty-saved">
+
+            <h2>No Saved Recipes?</h2>
+
+            <p>
+                Start browsing recipes and save your favourites
+                to view them here later.
+            </p>
+
+            <!-- Browse recipes button -->
+            <a href="recipes.html" class="browse-btn">
+                Browse Recipes
+            </a>
+
+        </section>
+
+    </main>
+
+    <!--  FOOTER SECTION -->
+    <footer class="footer">
+
+        <p>&copy; 2026 Student Spoon</p>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

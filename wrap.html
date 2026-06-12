@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Basic page setup -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Website title -->
+    <title>Student Spoon | Chicken Wrap</title>
+
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!--  HEADER SECTION -->
+    <header class="header">
+
+        <!-- Website logo -->
+        <h1 class="logo">Student Spoon</h1>
+
+        <!-- Navigation links -->
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="recipes.html">Browse Recipes</a>
+            <a href="categories.html">Categories</a>
+            <a href="about.html">About Us</a>
+            <a href="upload.html">Upload Recipes</a>
+        </nav>
+
+        <!-- Header icons -->
+        <div class="header-icons">
+
+            <!-- Saved recipes -->
+            <a href="saved.html">♡</a>
+
+            <!-- Login page -->
+            <a href="login.html">👤</a>
+
+            <!-- Mobile menu button -->
+            <button class="menu-btn">☰</button>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN CONTENT  -->
+    <main>
+
+        <!-- Recipe hero section -->
+        <section class="recipe-hero">
+
+            <h2>Chicken Wrap</h2>
+
+            <p>
+                A quick and simple chicken wrap recipe that is
+                perfect for lunch or dinner.
+            </p>
+
+        </section>
+
+        <!--  RECIPE IMAGE SECTION  -->
+        <section class="recipe-image-section">
+
+            <!-- Lazy loading improves performance -->
+            <img src="images/wrap.jpg"
+                 alt="Chicken wrap"
+                 class="recipe-image"
+                 loading="lazy">
+
+        </section>
+
+        <!--  RECIPE INFORMATION SECTION -->
+        <section class="recipe-info">
+
+            <!-- Flex container -->
+            <div class="info-container">
+
+                <!-- Cooking time -->
+                <article class="info-box">
+
+                    <h3>⏱️ Cooking Time</h3>
+
+                    <p>10 Minutes</p>
+
+                </article>
+
+                <!-- Difficulty -->
+                <article class="info-box">
+
+                    <h3>📖 Difficulty</h3>
+
+                    <p>Easy</p>
+
+                </article>
+
+                <!-- Servings -->
+                <article class="info-box">
+
+                    <h3>🍽️ Servings</h3>
+
+                    <p>1 Person</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- INGREDIENTS SECTION  -->
+        <section class="ingredients-section">
+
+            <h2>Ingredients</h2>
+
+            <ul class="ingredients-list">
+
+                <li>1 tortilla wrap</li>
+                <li>1 cooked chicken breast</li>
+                <li>Lettuce</li>
+                <li>Tomato slices</li>
+                <li>Grated cheese</li>
+                <li>Mayonnaise</li>
+                <li>Salt and pepper</li>
+
+            </ul>
+
+        </section>
+
+        <!--  INSTRUCTIONS SECTION  -->
+        <section class="instructions-section">
+
+            <h2>Cooking Instructions</h2>
+
+            <ol class="instructions-list">
+
+                <li>
+                    Heat the tortilla wrap in a frying pan for
+                    1 minute.
+                </li>
+
+                <li>
+                    Slice the cooked chicken into small pieces.
+                </li>
+
+                <li>
+                    Place lettuce, tomatoes and chicken onto
+                    the wrap.
+                </li>
+
+                <li>
+                    Add grated cheese and mayonnaise on top.
+                </li>
+
+                <li>
+                    Season with salt and pepper if needed.
+                </li>
+
+                <li>
+                    Fold the wrap tightly and serve warm.
+                </li>
+
+            </ol>
+
+        </section>
+
+        <!--  RELATED RECIPES SECTION  -->
+        <section class="related-section">
+
+            <h2>Related Recipes</h2>
+
+            <!-- Flex container -->
+            <div class="recipe-container">
+
+                <!-- Related recipe 1 -->
+                <article class="recipe-card">
+
+                    <img src="images/noodles.jpg"
+                         alt="Chicken noodles"
+                         loading="lazy">
+
+                    <h3>Chicken Noodles</h3>
+
+                    <a href="noodles.html"
+                       class="recipe-link">
+
+                        View Recipe
+
+                    </a>
+
+                </article>
+
+                <!-- Related recipe 2 -->
+                <article class="recipe-card">
+
+                    <img src="images/fried-rice.jpg"
+                         alt="Egg fried rice"
+                         loading="lazy">
+
+                    <h3>Egg Fried Rice</h3>
+
+                    <a href="fried-rice.html"
+                       class="recipe-link">
+
+                        View Recipe
+
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!--  FOOTER SECTION  -->
+    <footer class="footer">
+
+        <p>&copy; 2026 Student Spoon</p>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
